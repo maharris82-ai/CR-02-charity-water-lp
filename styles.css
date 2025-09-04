@@ -1,3 +1,59 @@
+/* Responsive styles for header and navigation */
+@media (max-width: 900px) {
+  .container {
+    padding: 0 8px;
+  }
+  .header-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .logo-container {
+    margin-left: 0;
+    margin-top: 10px;
+    align-self: flex-end;
+  }
+  .nav-links {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .header-content {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+  .logo-container img {
+    width: 120px;
+    max-width: 100%;
+  }
+  .hero {
+    padding: 20px 4px;
+  }
+  .hero h1 {
+    font-size: 1.1em;
+  }
+  .cta-button, .donate-button {
+    padding: 10px 18px;
+    font-size: 1em;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  section {
+    padding: 10px 4px;
+    margin: 10px 2px;
+  }
+  h2 {
+    font-size: 1.2em;
+  }
+  .impact-image {
+    width: 100%;
+    max-width: 140px;
+  }
+}
 /* Make the footer background white */
 footer {
   background: #fff;
