@@ -1,3 +1,9 @@
+/* Style for the Charity Water logo at the top left */
+.logo-container {
+  /* Align logo to the far right in the header */
+  margin-left: 30px;
+  margin-top: 0;
+}
 /* charity: water Brand Colors & Fonts
 
 Primary Colors:
@@ -24,9 +30,9 @@ Fonts:
 */
 
 /* Set up the main font and background color for the whole page */
-body {
-  background-color: #f4f8fb; /* Soft light blue for a fresh look */
-  font-family: 'Avenir', 'Proxima Nova', Arial, sans-serif;
+    body {
+      background-color: #f4f8fb; /* Soft light blue for a fresh look */
+      font-family: 'Proxima Nova'; /* Use only Proxima Nova for all text */
   margin: 0;
   padding: 0;
   color: #222;
